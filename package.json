@@ -1,0 +1,29 @@
+{
+  "name": "mit-6.102-sp26-selfstudy",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "ps0",
+    "ps1",
+    "ps2",
+    "ps3",
+    "ps4"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:ps0": "npm run test -w @selfstudy/ps0",
+    "test:ps1": "npm run test -w @selfstudy/ps1",
+    "test:ps2": "npm run test -w @selfstudy/ps2",
+    "test:ps3": "npm run test -w @selfstudy/ps3",
+    "test:ps4": "npm run test -w @selfstudy/ps4",
+    "verify:structure": "node scripts/verify-structure.mjs"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.3.0",
+    "mocha": "^11.7.1",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

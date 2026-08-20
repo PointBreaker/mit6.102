@@ -1,0 +1,9 @@
+{
+  "name": "@selfstudy/ps2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsx ../node_modules/mocha/bin/mocha.js \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  }
+}
